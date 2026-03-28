@@ -1,5 +1,11 @@
 # Python MongoDB REST API
 
+## Tentang Project
+
+Project ini adalah aplikasi backend **REST API** sederhana yang dibangun menggunakan **Python (FastAPI)** dan **MongoDB**. Aplikasi ini menyediakan operasi CRUD (Create, Read, Update, Delete) untuk mengelola data pengguna (users). MongoDB dijalankan melalui **Docker**, sehingga mudah disetup tanpa instalasi manual. Project ini cocok digunakan sebagai template atau referensi dalam membangun API backend modern berbasis Python.
+
+---
+
 Aplikasi backend REST API CRUD menggunakan Python (FastAPI) dan MongoDB dengan Docker.
 
 ## Fitur
